@@ -1,0 +1,43 @@
+{
+    "summary": {
+        "total_tests": 4,
+        "successful_tests": 4,
+        "success_rate": 1.0,
+        "average_semantic_similarity": 0.7279,
+        "average_latency_seconds": 15.155
+    },
+    "tests": [
+        {
+            "question": "What is EnterpriseOS?",
+            "expected_answer": "EnterpriseOS is an intelligent document management system designed to help organizations upload documents and find information quickly.",
+            "actual_answer": "I could not find the answer in the provided documents.",
+            "semantic_similarity": 0.0961,
+            "latency_seconds": 33.618,
+            "status": "SUCCESS"
+        },
+        {
+            "question": "What happens to PDF documents in EnterpriseOS?",
+            "expected_answer": "EnterpriseOS extracts text from PDF documents, divides the text into smaller chunks, and creates semantic embeddings for those chunks.",
+            "actual_answer": "The system extracts text from PDF documents, divides the text into smaller chunks, and creates semantic embeddings for those chunks. The embeddings are stored in a vector database called Weaviate.",
+            "semantic_similarity": 0.8154,
+            "latency_seconds": 10.3,
+            "status": "SUCCESS"
+        },
+        {
+            "question": "Where are the embeddings stored?",
+            "expected_answer": "The embeddings are stored in a vector database called Weaviate.",
+            "actual_answer": "The embeddings are stored in a vector database called Weaviate.",
+            "semantic_similarity": 1.0,
+            "latency_seconds": 7.428,
+            "status": "SUCCESS"
+        },
+        {
+            "question": "What does the local language model use to generate an answer?",
+            "expected_answer": "The local Llama 3.2 3B language model running through Ollama uses the retrieved document context to generate an answer.",
+            "actual_answer": "The local Llama 3.2 3B language model running through Ollama uses the retrieved document context to generate an answer.",
+            "semantic_similarity": 1.0,
+            "latency_seconds": 9.274,
+            "status": "SUCCESS"
+        }
+    ]
+}
